@@ -1,4 +1,4 @@
-# Makefile for Band App
+# Makefile for Tonare
 .PHONY: deploy check dev build install help
 
 # Default target

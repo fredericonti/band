@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Script de Verificação do Deploy - Band App
+# Script de Verificação do Deploy - Tonare
 # URL: https://band-vvet.onrender.com
 
 echo "🔍 Verificando status do site..."
