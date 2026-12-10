@@ -6,7 +6,7 @@ A documentação completa do projeto foi atualizada e inclui:
 
 - ✅ **README.md** - Documentação principal com visão geral, instalação e uso
 - ✅ **DEPLOY.md** - Guia detalhado de deploy para múltiplas plataformas
-- ✅ **ARCHITECTURE.md** - Documentação técnica da arquitetura
+- ✅ **ARCHITECTURE.md** (em `docs/`) - Documentação técnica da arquitetura
 - ✅ **CONTRIBUTING.md** - Guia de contribuição e padrões de código
 - ✅ **CHANGELOG.md** - Histórico de mudanças
 - ✅ **.env.example** - Template de variáveis de ambiente

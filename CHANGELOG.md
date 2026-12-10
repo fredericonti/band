@@ -5,6 +5,15 @@ Todas as mudanças notáveis neste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/),
 e este projeto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### 📚 Documentação
+
+- README reescrito para o Tonare: status do MVP, variáveis de ambiente, estrutura atual e deploy.
+- Guias de deploy movidos para `docs/deploy/`, `ARCHITECTURE.md` e `TROUBLESHOOTING.md` para `docs/` e `check-deploy.sh` para `scripts/`.
+
+---
+
 ## [1.2.0] - 2026-01-06
 
 ### ✨ Tonare MVP - Rebranding & Core Features
